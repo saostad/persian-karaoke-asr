@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite Saeid Ostad's technical report when using AvazNevis."
+type: software
+title: "AvazNevis — Persian singing transcription"
+version: "4.12"
+date-released: "2026-12-17"
+authors:
+  - given-names: Saeid
+    family-names: Ostad
+repository-code: "https://github.com/saostad/persian-karaoke-asr"
+url: "https://huggingface.co/saostad/avaznevis"
+preferred-citation:
+  type: report
+  title: "AvazNevis — Persian Lyrics Transcription Beyond Short Clips"
+  authors:
+    - given-names: Saeid
+      family-names: Ostad
+  year: 2026
+  version: "4.12"
+  url: "https://github.com/saostad/persian-karaoke-asr/releases/download/v4.12/AvazNevis-v4.12-report.pdf"

@@ -74,4 +74,4 @@ python -m pip install typst==0.15.2
 python -c 'import typst; typst.compile("paper/report.typ", root=".", output="report-local.pdf")'
 ```
 
-The public release adds the raw scoring switches to the standalone CLI. Default recognition and the three trained files are unchanged. The original private evaluation used the Karaoke worker, cached matches and partial replay of unchanged outputs. The standalone program accepts a sheet from the caller and does not implement online retrieval.
+The public release adds the raw scoring switches to the standalone CLI and uses the model identifier `saostad/avaznevis`. The recognition algorithm and all three trained files are unchanged. The original private evaluation used the Karaoke worker, cached matches and partial replay of unchanged outputs. The standalone program accepts a sheet from the caller and does not implement online retrieval.

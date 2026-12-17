@@ -149,7 +149,7 @@ def transcribe(audio16k: np.ndarray, opts: AsrOptions, *,
     """audio16k: the isolated vocals, mono float32 at 16 kHz."""
     backend = resolve_backend(opts.backend)
     if (backend == "transformers" and opts.language == "fa"
-            and opts.model_hf == "saostad/persian-karaoke-asr"):
+            and opts.model_hf == "saostad/avaznevis"):
         from . import persian_singing
 
         return persian_singing.recognize(audio16k, opts)

@@ -68,3 +68,18 @@ def test_aggregate_totals_and_pairing():
             previous = stages["full_recordings_v412"][group][key]
             assert previous["errors"] == b["errors"]
             assert previous["average_wer"] == b["average_wer"]
+
+
+def test_public_model_identifier_routes_to_avaznevis(monkeypatch):
+    audio = np.zeros(1600, dtype=np.float32)
+    assert cli.ps.MODEL_ID == "saostad/avaznevis"
+
+    def recognize(samples, options):
+        assert samples is audio
+        return "routed"
+
+    monkeypatch.setattr(cli.ps, "recognize", recognize)
+    from types import SimpleNamespace
+
+    options = SimpleNamespace(backend="transformers", language="fa", model_hf=cli.ps.MODEL_ID)
+    assert cli.transcribe.transcribe(audio, options) == "routed"

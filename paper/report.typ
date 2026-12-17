@@ -6,11 +6,11 @@
 #let ochre = rgb("#a74921")
 #let sans = "Libertinus Sans"
 #let label(body) = text(font: sans, size: 9pt, fill: teal, weight: "bold", body)
-#let title = "Persian lyrics transcription beyond short clips"
-#set document(title: title, keywords: ("Persian", "lyrics transcription", "weak supervision", "speech recognition"))
+#let title = "AvazNevis — Persian Lyrics Transcription Beyond Short Clips"
+#set document(title: title, author: "Saeid Ostad", keywords: ("AvazNevis", "Persian", "lyrics transcription", "weak supervision", "speech recognition"))
 #set page(paper: "a4", margin: (x: 21mm, top: 21mm, bottom: 22mm),
   header: block[
-    #grid(columns: (1fr, auto), label[TECHNICAL REPORT], text(font: sans, size: 9pt, fill: muted)[PERSIAN SINGING RECOGNITION   ·   V4.12])
+    #grid(columns: (1fr, auto), label[TECHNICAL REPORT], text(font: sans, size: 9pt, fill: muted)[AVAZNEVIS   ·   PERSIAN SINGING RECOGNITION   ·   V4.12])
     #v(3pt)
     #line(length: 100%, stroke: 0.65pt + rule)
   ],
@@ -38,17 +38,19 @@
 #let pct(v) = str(calc.round(v, digits: 2)) + "%"
 #let pairrow(name, row) = (name, pct(row.baseline.average_wer), pct(row.current.average_wer), str(calc.round(row.relative_decrease_percent,digits:1)) + "%", str(row.improved)+" / "+str(row.tied)+" / "+str(row.worse))
 #let cerrow(name,row) = (name, pct(row.base.cer),pct(row.pilot.cer),pct(row.full.cer))
-#block(above: 4pt, below: 7pt)[
-  #text(font: sans, size: 27pt, weight: "bold", top-edge: "ascender")[Persian lyrics transcription\ beyond short clips]
-  #v(7pt)
-  #text(font: sans, size: 15pt, fill: teal)[Weak supervision, acoustic evidence and evaluation on full songs]
+#block(above: 2pt, below: 19pt)[
+  #set par(spacing: 1pt)
+  #text(font: sans, size: 30pt, weight: "bold", top-edge: "ascender")[AvazNevis]
+  #v(9pt)
+  #text(font: sans, size: 20pt, weight: "bold")[Persian Lyrics Transcription Beyond Short Clips]
+  #v(11pt)
+  #text(font: sans, size: 14pt, fill: teal, weight: "bold")[Saeid Ostad]
 ]
-#v(3pt)
 #label[ABSTRACT]
 
 A recognizer can make fewer errors on selected passages and more errors on complete songs. We examine this failure in Persian lyrics transcription. A low-rank adaptation of a Persian Whisper model trained on 15.16 hours of weakly aligned vocals lowered pooled character error rate from 7.77% to 7.47% on 70 excerpts. On 25 songs it increased from 13.63% to 14.26%. Neither difference was conclusive across artists. The adapter produced 201 additional insertions, outweighing 86 avoided substitutions and deletions.
 
-A separate system kept the original recognizers frozen, compared readings at different time scales and trained small models to check proposed edits against vocal evidence. On 56 full recordings, mean word error rate (WER) decreased from 25.91% to 15.60% without lyrics and from 11.51% to 8.31% with stored lyric matches. These are exploratory comparisons against AI-assisted reference drafts. The evaluation includes development material and repeatedly examined recordings. We release inference code, learned components, training utilities and aggregate results to enable independent evaluation.
+AvazNevis keeps the original recognizers frozen and compares readings at different time scales. We trained small models to check proposed edits against the vocals. On 56 full recordings, mean word error rate (WER) decreased from 25.91% to 15.60% without lyrics and from 11.51% to 8.31% with stored lyric matches. These are exploratory comparisons against AI-assisted reference drafts. The evaluation includes development material and repeatedly examined recordings. We release inference code, learned components, training utilities and aggregate results to enable independent evaluation.
 
 = 1. What should a singing recognizer optimize?
 
@@ -189,7 +191,7 @@ Additional spelling and letter proposals showed diminishing returns. A later tri
 
 == Reproducibility and data availability
 
-The #cite("https://github.com/saostad/persian-karaoke-asr")[project repository] contains the learned numeric components, inference, scoring and selected training code, synthetic tests, aggregate measurements and this report's source. The upstream models are obtained separately. The private dataset, external lyric sheets, recording identifiers, derived audio features and per-song predictions are withheld. Readers can inspect the pipeline, verify the reported aggregate arithmetic and evaluate material they are authorized to use. Exact reconstruction of the private study requires the original data.
+The #cite("https://github.com/saostad/persian-karaoke-asr")[project repository] contains the learned numeric components, inference, scoring and selected training code, synthetic tests, aggregate measurements and this report's source. The #cite("https://huggingface.co/saostad/avaznevis")[AvazNevis model package] loads upstream models separately. The private dataset, external lyric sheets, recording identifiers, derived audio features and per-song predictions are withheld. Readers can inspect the pipeline, verify the reported aggregate arithmetic and evaluate material they are authorized to use. Exact reconstruction of the private study requires the original data.
 
 *AI assistance.* An AI coding assistant contributed to implementation, analysis and manuscript preparation. AI listening drafts served as provisional references in the full-song study. No independent human verification of those drafts is claimed.
 

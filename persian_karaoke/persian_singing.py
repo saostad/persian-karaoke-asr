@@ -24,7 +24,7 @@ from . import transcribe as asr
 from .lyrics import Line, Lyrics, Word, bare_word
 from .vocals import split_long, vocal_regions
 
-MODEL_ID = "saostad/persian-karaoke-asr"
+MODEL_ID = "saostad/avaznevis"
 GIVIA = "givia/whisper-large-v3-turbo-persian"
 TARANEH = "areffarhadi/Taraneh-WMedium"
 MUSIC_REV = "09b6de55ecb64bb450360dbd30a7d3d88d08165b"
