@@ -1,0 +1,6 @@
+-r requirements.txt
+jiwer==4.0.0
+rapidfuzz==3.14.7
+scikit-learn==1.10.0
+threadpoolctl==3.8.0
+pytest>=8,<10

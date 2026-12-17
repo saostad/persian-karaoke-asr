@@ -1,0 +1,432 @@
+{
+  "development38": {
+    "audio": {
+      "baseline": {
+        "recordings": 38,
+        "words": 8541,
+        "errors": 2174,
+        "substitutions": 1578,
+        "insertions": 282,
+        "deletions": 314,
+        "average_wer": 25.0941,
+        "pooled_wer": 25.4537,
+        "recording_interval": [
+          21.3152,
+          29.0026
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 38,
+        "words": 8541,
+        "errors": 1323,
+        "substitutions": 829,
+        "insertions": 155,
+        "deletions": 339,
+        "average_wer": 15.3097,
+        "pooled_wer": 15.49,
+        "recording_interval": [
+          12.4902,
+          18.3129
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 9.7843,
+      "relative_decrease_percent": 38.9906,
+      "fewer_errors": 851,
+      "improved": 38,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        7.8337,
+        11.9092
+      ]
+    },
+    "assisted": {
+      "baseline": {
+        "recordings": 38,
+        "words": 8541,
+        "errors": 823,
+        "substitutions": 393,
+        "insertions": 172,
+        "deletions": 258,
+        "average_wer": 9.2491,
+        "pooled_wer": 9.6359,
+        "recording_interval": [
+          7.2094,
+          11.3062
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 38,
+        "words": 8541,
+        "errors": 555,
+        "substitutions": 270,
+        "insertions": 100,
+        "deletions": 185,
+        "average_wer": 6.3295,
+        "pooled_wer": 6.4981,
+        "recording_interval": [
+          4.8493,
+          7.8935
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 2.9197,
+      "relative_decrease_percent": 31.5669,
+      "fewer_errors": 268,
+      "improved": 27,
+      "tied": 3,
+      "worse": 8,
+      "paired_interval_points": [
+        1.6126,
+        4.3104
+      ]
+    }
+  },
+  "check14": {
+    "audio": {
+      "baseline": {
+        "recordings": 14,
+        "words": 3224,
+        "errors": 930,
+        "substitutions": 657,
+        "insertions": 112,
+        "deletions": 161,
+        "average_wer": 28.7509,
+        "pooled_wer": 28.8462,
+        "recording_interval": [
+          23.3308,
+          34.054
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 14,
+        "words": 3224,
+        "errors": 533,
+        "substitutions": 330,
+        "insertions": 66,
+        "deletions": 137,
+        "average_wer": 16.494,
+        "pooled_wer": 16.5323,
+        "recording_interval": [
+          13.2791,
+          19.7404
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 12.2569,
+      "relative_decrease_percent": 42.6313,
+      "fewer_errors": 397,
+      "improved": 14,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        8.8854,
+        15.815
+      ]
+    },
+    "assisted": {
+      "baseline": {
+        "recordings": 14,
+        "words": 3224,
+        "errors": 525,
+        "substitutions": 261,
+        "insertions": 83,
+        "deletions": 181,
+        "average_wer": 17.0842,
+        "pooled_wer": 16.2841,
+        "recording_interval": [
+          13.018,
+          21.5341
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 14,
+        "words": 3224,
+        "errors": 405,
+        "substitutions": 211,
+        "insertions": 70,
+        "deletions": 124,
+        "average_wer": 12.9184,
+        "pooled_wer": 12.562,
+        "recording_interval": [
+          9.9648,
+          16.1501
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 4.1658,
+      "relative_decrease_percent": 24.3837,
+      "fewer_errors": 120,
+      "improved": 12,
+      "tied": 2,
+      "worse": 0,
+      "paired_interval_points": [
+        2.1502,
+        6.5707
+      ]
+    }
+  },
+  "new4": {
+    "audio": {
+      "baseline": {
+        "recordings": 4,
+        "words": 826,
+        "errors": 200,
+        "substitutions": 130,
+        "insertions": 30,
+        "deletions": 40,
+        "average_wer": 23.7704,
+        "pooled_wer": 24.2131,
+        "recording_interval": [
+          16.8157,
+          30.5866
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 4,
+        "words": 826,
+        "errors": 126,
+        "substitutions": 72,
+        "insertions": 21,
+        "deletions": 33,
+        "average_wer": 15.2839,
+        "pooled_wer": 15.2542,
+        "recording_interval": [
+          8.3304,
+          19.7763
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 8.4865,
+      "relative_decrease_percent": 35.7019,
+      "fewer_errors": 74,
+      "improved": 4,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        3.4958,
+        13.9484
+      ]
+    },
+    "assisted": {
+      "baseline": {
+        "recordings": 4,
+        "words": 826,
+        "errors": 109,
+        "substitutions": 51,
+        "insertions": 19,
+        "deletions": 39,
+        "average_wer": 13.4499,
+        "pooled_wer": 13.1961,
+        "recording_interval": [
+          9.4272,
+          17.4726
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 4,
+        "words": 826,
+        "errors": 88,
+        "substitutions": 44,
+        "insertions": 18,
+        "deletions": 26,
+        "average_wer": 10.9666,
+        "pooled_wer": 10.6538,
+        "recording_interval": [
+          6.1551,
+          15.7782
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 2.4833,
+      "relative_decrease_percent": 18.463,
+      "fewer_errors": 21,
+      "improved": 4,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        1.1265,
+        3.6261
+      ]
+    }
+  },
+  "later18": {
+    "audio": {
+      "baseline": {
+        "recordings": 18,
+        "words": 4050,
+        "errors": 1130,
+        "substitutions": 787,
+        "insertions": 142,
+        "deletions": 201,
+        "average_wer": 27.6441,
+        "pooled_wer": 27.9012,
+        "recording_interval": [
+          23.1535,
+          32.175
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 18,
+        "words": 4050,
+        "errors": 659,
+        "substitutions": 402,
+        "insertions": 87,
+        "deletions": 170,
+        "average_wer": 16.2251,
+        "pooled_wer": 16.2716,
+        "recording_interval": [
+          13.3601,
+          19.085
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 11.419,
+      "relative_decrease_percent": 41.3072,
+      "fewer_errors": 471,
+      "improved": 18,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        8.5092,
+        14.4662
+      ]
+    },
+    "assisted": {
+      "baseline": {
+        "recordings": 18,
+        "words": 4050,
+        "errors": 634,
+        "substitutions": 312,
+        "insertions": 102,
+        "deletions": 220,
+        "average_wer": 16.2766,
+        "pooled_wer": 15.6543,
+        "recording_interval": [
+          12.8758,
+          19.8493
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 18,
+        "words": 4050,
+        "errors": 493,
+        "substitutions": 255,
+        "insertions": 88,
+        "deletions": 150,
+        "average_wer": 12.4847,
+        "pooled_wer": 12.1728,
+        "recording_interval": [
+          9.9233,
+          15.256
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 3.7919,
+      "relative_decrease_percent": 23.2965,
+      "fewer_errors": 141,
+      "improved": 16,
+      "tied": 2,
+      "worse": 0,
+      "paired_interval_points": [
+        2.1641,
+        5.6655
+      ]
+    }
+  },
+  "combined": {
+    "audio": {
+      "baseline": {
+        "recordings": 56,
+        "words": 12591,
+        "errors": 3304,
+        "substitutions": 2365,
+        "insertions": 424,
+        "deletions": 515,
+        "average_wer": 25.9137,
+        "pooled_wer": 26.241,
+        "recording_interval": [
+          22.9369,
+          28.9615
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 56,
+        "words": 12591,
+        "errors": 1982,
+        "substitutions": 1231,
+        "insertions": 242,
+        "deletions": 509,
+        "average_wer": 15.604,
+        "pooled_wer": 15.7414,
+        "recording_interval": [
+          13.493,
+          17.8355
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 10.3098,
+      "relative_decrease_percent": 39.785,
+      "fewer_errors": 1322,
+      "improved": 56,
+      "tied": 0,
+      "worse": 0,
+      "paired_interval_points": [
+        8.6691,
+        12.0432
+      ]
+    },
+    "assisted": {
+      "baseline": {
+        "recordings": 56,
+        "words": 12591,
+        "errors": 1457,
+        "substitutions": 705,
+        "insertions": 274,
+        "deletions": 478,
+        "average_wer": 11.5079,
+        "pooled_wer": 11.5718,
+        "recording_interval": [
+          9.5466,
+          13.4816
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "current": {
+        "recordings": 56,
+        "words": 12591,
+        "errors": 1048,
+        "substitutions": 525,
+        "insertions": 188,
+        "deletions": 335,
+        "average_wer": 8.3079,
+        "pooled_wer": 8.3234,
+        "recording_interval": [
+          6.8042,
+          9.8389
+        ],
+        "sample_at_most_four_percent": false
+      },
+      "decrease_percentage_points": 3.2,
+      "relative_decrease_percent": 27.807,
+      "fewer_errors": 409,
+      "improved": 43,
+      "tied": 5,
+      "worse": 8,
+      "paired_interval_points": [
+        2.1527,
+        4.3305
+      ]
+    }
+  }
+}

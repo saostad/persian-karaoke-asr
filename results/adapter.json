@@ -1,0 +1,106 @@
+{
+  "passages": {
+    "base": {
+      "characters": 4566,
+      "errors": 355,
+      "cer": 7.7749,
+      "substitutions": 136,
+      "deletions": 103,
+      "insertions": 116
+    },
+    "pilot": {
+      "characters": 4566,
+      "errors": 328,
+      "cer": 7.1835,
+      "substitutions": 130,
+      "deletions": 86,
+      "insertions": 112
+    },
+    "full": {
+      "characters": 4566,
+      "errors": 341,
+      "cer": 7.4682,
+      "substitutions": 138,
+      "deletions": 95,
+      "insertions": 108
+    },
+    "full_vs_base": {
+      "items": 70,
+      "artists": 15,
+      "delta_pp": -0.3066,
+      "relative_error_reduction_pct": 3.94,
+      "artist_bootstrap_95_pp": [
+        -1.7206,
+        0.9317
+      ],
+      "better": 24,
+      "tied": 27,
+      "worse": 19
+    },
+    "full_vs_pilot": {
+      "items": 70,
+      "artists": 15,
+      "delta_pp": 0.2847,
+      "relative_error_reduction_pct": -3.96,
+      "artist_bootstrap_95_pp": [
+        -0.7489,
+        1.3539
+      ],
+      "better": 19,
+      "tied": 36,
+      "worse": 15
+    }
+  },
+  "songs": {
+    "base": {
+      "characters": 18216,
+      "errors": 2482,
+      "cer": 13.6254,
+      "substitutions": 671,
+      "deletions": 768,
+      "insertions": 1043
+    },
+    "pilot": {
+      "characters": 18216,
+      "errors": 2610,
+      "cer": 14.3281,
+      "substitutions": 673,
+      "deletions": 735,
+      "insertions": 1202
+    },
+    "full": {
+      "characters": 18216,
+      "errors": 2597,
+      "cer": 14.2567,
+      "substitutions": 651,
+      "deletions": 702,
+      "insertions": 1244
+    },
+    "full_vs_base": {
+      "items": 25,
+      "artists": 25,
+      "delta_pp": 0.6313,
+      "relative_error_reduction_pct": -4.63,
+      "artist_bootstrap_95_pp": [
+        -0.3012,
+        1.6852
+      ],
+      "better": 9,
+      "tied": 1,
+      "worse": 15
+    },
+    "full_vs_pilot": {
+      "items": 25,
+      "artists": 25,
+      "delta_pp": -0.0714,
+      "relative_error_reduction_pct": 0.5,
+      "artist_bootstrap_95_pp": [
+        -0.6808,
+        0.5044
+      ],
+      "better": 15,
+      "tied": 0,
+      "worse": 10
+    }
+  }
+}
